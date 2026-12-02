@@ -1,0 +1,159 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.39.0.0
+Copyright (C) 2023 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 yang, 1, LIC=7YKYW-Q3Q8P-06KQU-SDMX4-C5LIW-B6T2H
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.39.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.39.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.2.0.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\yang\Downloads\rm_code\ycl25\ycl_25_shangchang\shao__bing\robot\MDK-ARM\LRJ_Infantry_RM2021.uvprojx
+Project File Date:  03/21/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin'
+Build target 'InfantryC'
+compiling bsp_usart.c...
+..\bsp\boards\bsp_usart.h(23): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\fuction\st_version.h(36): warning:  #1295-D: Deprecated declaration send_selected_game_info - give arg types
+  void send_selected_game_info();
+..\fuction\st_version.h(37): warning:  #1295-D: Deprecated declaration receive_from_C_board - give arg types
+  void receive_from_C_board();
+..\fuction\st_version.h(38): warning:  #1295-D: Deprecated declaration send_gimbal_data_to_c_bord - give arg types
+  void send_gimbal_data_to_c_bord();
+..\fuction\gimbal.h(44): warning:  #1295-D: Deprecated declaration Gimbal_no_navigation_ctrl - give arg types
+  void Gimbal_no_navigation_ctrl();	//云台无导航控制
+..\fuction\gimbal.h(45): warning:  #1295-D: Deprecated declaration Gimbal_navigation_ctrl - give arg types
+  void Gimbal_navigation_ctrl(); //云台导航控制
+..\fuction\gimbal.h(48): warning:  #1295-D: Deprecated declaration init_gryo - give arg types
+  void init_gryo();
+..\fuction\gimbal.h(50): warning:  #1295-D: Deprecated declaration Gimbal_Motor_Control - give arg types
+  void Gimbal_Motor_Control();//云台总控制函数
+..\fuction\gimbal.h(68): warning:  #1295-D: Deprecated declaration Gimbal_Motor_remote_Speed_Set - give arg types
+  void Gimbal_Motor_remote_Speed_Set();
+..\bsp\boards\bsp_usart.c(363): warning:  #550-D: variable "yaw"  was set but never used
+  	int i,yaw,pitch,fire;
+..\bsp\boards\bsp_usart.c(363): warning:  #550-D: variable "pitch"  was set but never used
+  	int i,yaw,pitch,fire;
+..\bsp\boards\bsp_usart.c(363): warning:  #177-D: variable "fire"  was declared but never referenced
+  	int i,yaw,pitch,fire;
+..\bsp\boards\bsp_usart.c(563): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\bsp\boards\bsp_usart.c: 13 warnings, 0 errors
+compiling gimbal_ctrl.c...
+..\fuction\gimbal.h(44): warning:  #1295-D: Deprecated declaration Gimbal_no_navigation_ctrl - give arg types
+  void Gimbal_no_navigation_ctrl();	//云台无导航控制
+..\fuction\gimbal.h(45): warning:  #1295-D: Deprecated declaration Gimbal_navigation_ctrl - give arg types
+  void Gimbal_navigation_ctrl(); //云台导航控制
+..\fuction\gimbal.h(48): warning:  #1295-D: Deprecated declaration init_gryo - give arg types
+  void init_gryo();
+..\fuction\gimbal.h(50): warning:  #1295-D: Deprecated declaration Gimbal_Motor_Control - give arg types
+  void Gimbal_Motor_Control();//云台总控制函数
+..\fuction\gimbal.h(68): warning:  #1295-D: Deprecated declaration Gimbal_Motor_remote_Speed_Set - give arg types
+  void Gimbal_Motor_remote_Speed_Set();
+..\fuction\niming.h(15): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\fuction\st_version.h(36): warning:  #1295-D: Deprecated declaration send_selected_game_info - give arg types
+  void send_selected_game_info();
+..\fuction\st_version.h(37): warning:  #1295-D: Deprecated declaration receive_from_C_board - give arg types
+  void receive_from_C_board();
+..\fuction\st_version.h(38): warning:  #1295-D: Deprecated declaration send_gimbal_data_to_c_bord - give arg types
+  void send_gimbal_data_to_c_bord();
+..\fuction\gimbal_ctrl.c(61): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      if (pitch_changes > PITCH_CHANGEMAX) pitch_changes = PITCH_CHANGEMAX;
+..\fuction\gimbal_ctrl.c(83): warning:  #1-D: last line of file ends without a newline
+  }
+..\fuction\gimbal_ctrl.c: 11 warnings, 0 errors
+compiling init.c...
+..\bsp\boards\bsp_usart.h(23): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\fuction\ammunition_feed_ctrl.h(8): warning:  #1295-D: Deprecated declaration single_shoot - give arg types
+  void single_shoot();
+..\fuction\ammunition_feed_ctrl.h(9): warning:  #1295-D: Deprecated declaration normal_shoot - give arg types
+  void normal_shoot();
+..\fuction\init.c: 3 warnings, 0 errors
+compiling chassis_ctrl.c...
+..\fuction\gimbal.h(44): warning:  #1295-D: Deprecated declaration Gimbal_no_navigation_ctrl - give arg types
+  void Gimbal_no_navigation_ctrl();	//云台无导航控制
+..\fuction\gimbal.h(45): warning:  #1295-D: Deprecated declaration Gimbal_navigation_ctrl - give arg types
+  void Gimbal_navigation_ctrl(); //云台导航控制
+..\fuction\gimbal.h(48): warning:  #1295-D: Deprecated declaration init_gryo - give arg types
+  void init_gryo();
+..\fuction\gimbal.h(50): warning:  #1295-D: Deprecated declaration Gimbal_Motor_Control - give arg types
+  void Gimbal_Motor_Control();//云台总控制函数
+..\fuction\gimbal.h(68): warning:  #1295-D: Deprecated declaration Gimbal_Motor_remote_Speed_Set - give arg types
+  void Gimbal_Motor_remote_Speed_Set();
+..\fuction\chassis_power.h(16): warning:  #1295-D: Deprecated declaration Send_Power_Cap - give arg types
+  void Send_Power_Cap();
+..\fuction\chassis_ctrl.c(36): warning:  #1295-D: Deprecated declaration Chassis_Ctrl_k - give arg types
+  void Chassis_Ctrl_k();		//键盘控制底盘
+..\fuction\chassis_ctrl.c: 7 warnings, 0 errors
+compiling gimbal_task.c...
+..\fuction\ammunition_feed_ctrl.h(8): warning:  #1295-D: Deprecated declaration single_shoot - give arg types
+  void single_shoot();
+..\fuction\ammunition_feed_ctrl.h(9): warning:  #1295-D: Deprecated declaration normal_shoot - give arg types
+  void normal_shoot();
+..\bsp\boards\bsp_fric.h(11): warning:  #47-D: incompatible redefinition of macro "SHOOT_FRIC_PWM_ADD_VALUE"  (declared at line 35 of "..\application\shoot.h")
+  #define SHOOT_FRIC_PWM_ADD_VALUE    120.0f
+..\fuction\gimbal.h(44): warning:  #1295-D: Deprecated declaration Gimbal_no_navigation_ctrl - give arg types
+  void Gimbal_no_navigation_ctrl();	//云台无导航控制
+..\fuction\gimbal.h(45): warning:  #1295-D: Deprecated declaration Gimbal_navigation_ctrl - give arg types
+  void Gimbal_navigation_ctrl(); //云台导航控制
+..\fuction\gimbal.h(48): warning:  #1295-D: Deprecated declaration init_gryo - give arg types
+  void init_gryo();
+..\fuction\gimbal.h(50): warning:  #1295-D: Deprecated declaration Gimbal_Motor_Control - give arg types
+  void Gimbal_Motor_Control();//云台总控制函数
+..\fuction\gimbal.h(68): warning:  #1295-D: Deprecated declaration Gimbal_Motor_remote_Speed_Set - give arg types
+  void Gimbal_Motor_remote_Speed_Set();
+..\fuction\st_version.h(36): warning:  #1295-D: Deprecated declaration send_selected_game_info - give arg types
+  void send_selected_game_info();
+..\fuction\st_version.h(37): warning:  #1295-D: Deprecated declaration receive_from_C_board - give arg types
+  void receive_from_C_board();
+..\fuction\st_version.h(38): warning:  #1295-D: Deprecated declaration send_gimbal_data_to_c_bord - give arg types
+  void send_gimbal_data_to_c_bord();
+..\application\gimbal_task.c: 11 warnings, 0 errors
+linking...
+Program Size: Code=102464 RO-data=13128 RW-data=1808 ZI-data=60408  
+FromELF: creating hex file...
+"standard_tpye_c\standard_tpye_c.axf" - 0 Error(s), 45 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM::CMSIS@5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.2.17.1.pack
+                Keil::STM32F4xx_DFP@2.17.1
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_InfantryC
+  C:/Users/yang/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+  C:/Users/yang/AppData/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@5.6.0
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>
